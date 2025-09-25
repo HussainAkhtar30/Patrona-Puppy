@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <title>Patrona Puppy</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link rel="shortcut icon" type="image/png" href="img/logo.png"/>
+
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700,800" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.css">
+
+
+  <script src="js/jquery-3.2.1.min.js"></script>
+  <script src="js/jquery-3.5.1.min.js"></script>
+
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/animate.css">
+  <link rel="stylesheet" href="css/owl.carousel.min.css">
+  <link rel="stylesheet" href="fonts/ionicons/css/ionicons.min.css">
+  <link rel="stylesheet" href="fonts/fontawesome/css/font-awesome.min.css">
+  <link rel="stylesheet" href="fonts/flaticon/font/flaticon.css">
+  <link href="register/css/popuo-box.css" rel="stylesheet" type="text/css" media="all" />
+  <!-- Theme Style -->
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .site-footer {
+  padding: 15px 0;   /* kam height */
+  background: #222;  /* optional */
+  color: #fff;
+}
+
+.site-footer h3 {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.site-footer p,
+.site-footer li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.site-footer .footer-social li {
+  margin-right: 5px;
+}
+
+  </style>
+
+</head>
+
+<body>
+  <!-- start logo -->
+  <header role="banner">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand absolute" href="index.html"><img src="img/logo.svg" width="20%"
+            style="padding-right: 10px;">patrona puppy</a>
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExample05"
+          aria-controls="navbarsExample05" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- start nav -->
+        <div class="collapse navbar-collapse" id="navbarsExample05" style="margin-left: 5em;">
+          <ul class="navbar-nav mx-auto pl-lg-5 pl-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="breed.html">Dog Breeds</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="puppy_care.html">Puppy care</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="FAQs.html">FAQ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="#" data-target="#login" data-toggle="modal">Login</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- END header -->
+  <!-- start log in -->
+  <div id="login" class="modal fade" role="dialog">
+    <div class="modal-dialog">
+
+      <div class="modal-content">
+        <div class="modal-body">
+          <button data-dismiss="modal" class="close">&times;</button>
+          <h4>Login</h4>
+          <form method="post" name="loginform">
+            <input type="text" Name="Username" placeholder="Username" id="username" required>
+            <input type="password" id="password" Name="Password" placeholder="Password" required>
+            <br>
+            <button type="button" id="btn_login" class="btn btn-success btn-sm" value="LOGIN"  onclick="Wefunction()">Login</button>
+            <br>
+
+            <input type="checkbox" id="brand1" value="">
+            <label><span></span>Remember me</label>
+            <br>
+            <a href="mailto:info@patrona.com?subject=Forgot Password
+            &body=Please send me new Password!">Forgot password?</a>
+
+
+            <div class="aitssendbuttonw3ls"></div>
+            <p> <a class="w3_play_icon1" href="register.html">
+                    Register new account</a></p>
+            <div class="clear"></div>
+    </div>
+    </form>
+      </div>
+    </div>
+  </div>
+  </div>
+  <!--Trigger-->
+  <!-- END header -->
+
+  <section class="home-slider owl-carousel">
+    <div class="slider-item" style="background-image: url('img/slider-1.webp');">
+
+      <div class="container">
+        <div class="row slider-text align-items-center justify-content-center">
+          <div class="col-md-8 text-center col-sm-12 element-animate">
+            <h1>More Than a Friend</h1>
+<p class="mb-5">Across the ages, dogs have walked beside us as protectors, helpers, and companions. Their loyalty and love make them one of humanity’s greatest treasures.</p>
+
+            <p><a href="https://www.rover.com/blog/dogs-called-mans-best-friend/" class="btn btn-white btn-outline-white">Let's explore</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="slider-item" style="background-image: url('img/slider-2.jpg');">
+      <div class="container">
+        <div class="row slider-text align-items-center justify-content-center">
+          <div class="col-md-8 text-center col-sm-12 element-animate">
+            <h1>A Family of Love</h1>
+<p class="mb-5">More than ever, dogs are included in family celebrations and everyday life, becoming precious members of the family.</p>
+
+            <p><a href="https://theconversation.com/when-pets-are-family-the-benefits-extend-into-society-109179" class="btn btn-white btn-outline-white">Let's explore</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+  <!-- END slider -->
+
+  <section class="section element-animate">
+    <div class="container index_content">
+      <div class="row justify-content-center mb-5">
+        <div class="section-heading">
+          <h2>PATRONA PUPPY</h2>
+          <p class="small-sub-heading">A destination for Dog lovers.</p>
+        </div>
+      </div>
+
+      <div class="row" style="margin-bottom: 5em">
+        <div class="col-md-7 mb-4">
+          <img src="img/index_1.webp"alt="Image placeholder" class="img-fluid float-left">
+        </div>
+        <div class="col-md-5">
+          <p>Hi! <span>I'm Patrona.</span>I never imagined I would meet such beautiful creatures in my life.</p>
+          <p>During my years of service in the army, I faced many challenges—tough missions, harsh weather, and homesickness. Yet, the army dogs always stood by us with their loyalty and warmth.</p>
+          <p>Gradually, I realized how truly special they are and began studying their nature, character, and the many ways they inspire us.</p>
+
+
+        </div>
+      </div>
+
+      <div class="row" style="margin-bottom: 5em;">
+
+        <div class="col-md-5">
+          <p>I met Rex – a brave and clever dog in our corps. He was full of courage and intelligence.</p>
+          <p>This loyal partner joined me on many missions and even protected my life countless times. To me, he is more than a friend – he is family.</p>
+          <p>At first, I thought this bond was only mine, but soon I saw my comrades shared the same deep connection with their dogs. It is truly amazing.</p>
+        </div>
+
+        <div class="col-md-7 mb-4">
+          <img src="img/index_2.jpg" alt="Image placeholder" class="img-fluid float-right">
+        </div>
+      </div>
+
+
+
+      <div class="container "
+        style="background-color:#1c2630; padding:5em; margin-bottom: 5em; font-size: 1.2em; font-weight: bold;">
+
+        <p>From Europe to North America and back to Asia, our army corps was stationed in many lands. Along the way, I discovered countless animals, yet dogs always drew my greatest admiration.</p>
+
+        <p>They are wonderful companions whose spirit inspired me.
+That inspiration grew into a dream: to study them closely and share their beauty with others when I came back home.</p>
+      </div>
+
+
+      <div class="row" style="margin-bottom: 5em;">
+        <div class="col-md-7 mb-4">
+          <img src="img/index_3.jpg" alt="Image placeholder" class="img-fluid float-left">
+        </div>
+        <div class="col-md-5">
+          <p>After completing my army service, I returned home and continued studying the dogs I had met, along with researching new breeds.</p>
+          <p>I shared this passion with my friend Chad, a veterinary doctor, who was delighted with the idea and gave his full support.</p>
+          <p>That is why I created this website—to share my experiences and provide puppy care tips for everyone, with Chad’s professional guidance.</p>
+        </div>
+      </div>
+
+
+      <div class="row">
+
+        <div class="col-md-5">
+          <p> <span>We truly appreciate your visit to our website.</span> </p>
+          <p>Our goal is to provide valuable knowledge about dogs, and we welcome you to share your personal stories with us.</p>
+          <p>Should you have any questions not answered here, please don’t hesitate to contact us—we will reply to you very soon.</p>
+        </div>
+
+        <div class="col-md-7 mb-4">
+          <img src="img/index_4.jpg" alt="Image placeholder" class="img-fluid float-right" ;>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- END section -->
+
+  <!-- START Newest topic -->
+  <section class="section blog bg-light">
+    <div class="container">
+      <div class="row justify-content-center mb-5 element-animate">
+        <div class="col-md-8 text-center">
+          <h2 class="heading mb-4">Newest topics</h2>
+        </div>
+      </div>
+
+      <div class="row element-animate">
+        <div class="col-md-6">
+          <div class="media mb-4 d-md-flex d-block element-animate">
+            <a href="#" class="mr-5"><img src="img/story_1.jpg" alt="Placeholder image" class="img-fluid"></a>
+            <div class="media-body">
+              <span class="post-meta">Dog Breeds</span>
+              <h3 class="mt-2 text-black"><a href="#">The Big Secret About Australian Shepherds</a></h3>
+              <p>No need for suspense—we’ll tell you right away. Despite their name, Australian Shepherds don’t really come from Australia. Sounds unbelievable, but it’s true! <br><a href="https://www.offtheleash.com.au/dog-breeds/breed-of-the-week-australian-shepherd/" class="btn btn-primary btn-sm">Read more</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="media mb-4 d-md-flex d-block element-animate">
+            <a href="#" class="mr-5"><img src="img/story_2.jpg" alt="Placeholder image" class="img-fluid"></a>
+            <div class="media-body">
+              <span class="post-meta">Puppy care</span>
+              <h3 class="mt-2 text-black"><a href="puppy_care.html">Right ways to groom your puppy</a></h3>
+              <p><a href="#" class="btn btn-primary btn-sm">Read more</a></p>
+            </div>
+          </div>
+        
+       
+          <div class="media mb-4 d-md-flex d-block element-animate">
+            <a href="#" class="mr-5"><img src="img/story_3.jpg" alt="Placeholder image" class="img-fluid"></a>
+            <div class="media-body">
+              <span class="post-meta">FQA</span>
+              <h3 class="mt-2 text-black"><a href="#">Puppy and dog vaccination schedules </a></h3>
+              <p><a href="FAQs.html" class="btn btn-primary btn-sm">Read more</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-center mb-5 element-animate ">
+
+        <a href="#" class="btn btn-primary">Explore All Topics</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- END Latest story -->
+  <!-- start footer -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="row mb-2"> <!-- mb-5 → mb-2 -->
+      <div class="col-md-4 mb-2"> <!-- mb-5 → mb-2 -->
+        <h3>About Patrona Puppy</h3>
+        <p class="mb-2">This website is created by a veteran who wishes to share stories about the dogs she has met and studied. It is also a place for dog lovers who want to learn more about these amazing creatures.</p>
+        <ul class="list-unstyled footer-link d-flex footer-social">
+          <li><a href="#" class="p-2"><span class="fa fa-twitter"></span></a></li>
+          <li><a href="#" class="p-2"><span class="fa fa-facebook"></span></a></li>
+          <li><a href="#" class="p-2"><span class="fa fa-linkedin"></span></a></li>
+          <li><a href="#" class="p-2"><span class="fa fa-instagram"></span></a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-5 mb-2">
+        <h3>Contact Info</h3>
+        <ul class="list-unstyled footer-link">
+          <li><span class="d-block">Address:</span><span class="text-white">Aptech North Nazimabad</span></li>
+          <li><span class="d-block">Telephone:</span><span class="text-white">+92 340 3354272</span></li>
+          <li><span class="d-block">Email:</span><span class="text-white">imobaidafridi@gmail.com</span></li>
+        </ul>
+      </div>
+
+      <div class="col-md-3 mb-2">
+        <h3>Quick Links</h3>
+        <ul class="list-unstyled footer-link">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="breed.html">Dog Breeds</a></li>
+          <li><a href="puppy_care.html">Puppy Care</a></li>
+          <li><a href="FAQs.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-12 text-center">
+        <p>&copy; <script>document.write(new Date().getFullYear());</script> All rights reserved | This website is made by Ubaid</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+  <!-- END footer -->
+
+  <!-- loader -->
+  <div id="loader" class="show fullscreen"><svg class="circular" width="48px" height="48px">
+      <circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
+      <circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10"
+        stroke="#f4b214" /></svg></div>
+
+  <script src="js/jquery-3.2.1.min.js"></script>
+  <script src="js/jquery-3.5.1.min.js"></script>
+  <script src="js/popper.min.js"></script> 
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="json/data_dog.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script>
+</body>
+
+</html>
+<script>
+  function Wefunction() {
+    var username = document.getElementById("username").value;
+        var password = document.getElementById("password").value;
+        if (username == null || username == "") {
+            alert("Please enter the username.");
+            return false;
+        }
+        if (password == null || password == "") {
+            alert("Please enter the password.");
+            return false;
+        }
+        else{alert('Login Succes! \nLets explore the website more!');
+        document.location = 'index.html'}     
+  }
+  </script>
